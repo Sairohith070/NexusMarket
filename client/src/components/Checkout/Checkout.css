@@ -1,0 +1,36 @@
+/* src/pages/Checkout.css */
+.checkout-container {
+    max-width: 400px;
+    margin: 100px auto;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.checkout-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.checkout-container button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #38b6ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkout-container button:hover {
+    background-color: #1994d8;
+}
+
+.checkout-container button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
