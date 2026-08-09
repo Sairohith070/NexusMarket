@@ -1,36 +1,104 @@
-/* src/pages/Checkout.css */
+/* Checkout.css */
 .checkout-container {
     max-width: 400px;
     margin: 100px auto;
     text-align: center;
-    padding: 20px;
+    padding: 30px;
     border: 1px solid #ddd;
     border-radius: 12px;
-    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
     background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .checkout-container h2 {
-    margin-bottom: 20px;
-    color: #333;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 28px;
+}
+
+.checkout-container p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #34495e;
+}
+
+.checkout-container p strong {
+    color: #38b6ff;
+    font-size: 20px;
 }
 
 .checkout-container button {
-    padding: 10px 20px;
+    padding: 12px 30px;
     font-size: 16px;
+    font-weight: 600;
     background-color: #38b6ff;
     color: white;
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 250px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
 }
 
-.checkout-container button:hover {
+.checkout-container button:hover:not(:disabled) {
     background-color: #1994d8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(25, 148, 216, 0.3);
 }
 
 .checkout-container button:disabled {
-    background-color: #ccc;
+    background-color: #bdc3c7;
     cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+.button-loading {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Toast notification styling override */
+.Toastify__toast {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-radius: 8px !important;
+}
+
+.Toastify__toast--success {
+    background: #38b6ff !important;
+    color: white !important;
+}
+
+@media (max-width: 480px) {
+    .checkout-container {
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    .checkout-container h2 {
+        font-size: 24px;
+    }
 }

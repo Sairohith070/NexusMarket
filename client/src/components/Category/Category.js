@@ -70,7 +70,7 @@ const Category = (props) => {
                     <div className="category__product__card">
                         {props.items.map((data) => <ItemCard item={data} category={props.category}/>)}
                         <div className="show__more__action">
-                            <Button variant='outlined' sx={[ {width: '200px', height: '50px', borderRadius: '20px' , fontWeight: '700', backgroundColor: '#FFE26E', borderColor: '#FFE26E', color: 'black' }, {'&:hover': { borderColor: '#FFE26E', backgroundColor: "none" }}]}>Show more</Button>
+                            <Button variant='outlined' sx={[ {width: '200px', height: '50px', borderRadius: '20px' , fontWeight: '700', backgroundColor: '#709ffc', borderColor: '#709ffc', color: 'black' }, {'&:hover': { borderColor: '#709ffc', backgroundColor: "none" }}]}>Show more</Button>
                         </div>
                     </div>
                 </div>

@@ -1,14 +1,14 @@
 {
-  "name": "Floridalewisu",
+  "name": "NexusMarket",
   "version": "1.0.0",
-  "description": "Test Server for SHEMA",
+  "description": "Test Server for NexusMarket",
   "proxy": "http://localhost:3000/1 ",
   "main": "server.js",
   "scripts": {
     "start": "node server",
     "dev": "nodemon server"
   },
-  "author": "Floridalewisu",
+  "author": "NexusMarket",
   "license": "ISC",
   "dependencies": {
     "axios": "^1.9.0",

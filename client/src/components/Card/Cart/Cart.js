@@ -19,7 +19,7 @@ const style = {
   width: '45%',
   height: '400px',
   bgcolor: 'background.paper',
-  border: '5px solid #FFE26E',
+  border: '5px solid #709ffc',
   borderRadius: '15px',
   boxShadow: 24,
   p: 4,
